@@ -3,7 +3,7 @@ version: 1.0.0
 description: 基于国家卫生健康委《儿童青少年肥胖食养指南（2024年版）》及官方问答蒸馏的AI营养科普对话Skill。
 author: 王润圆（中国注册营养师，昆明医科大学营养与食品卫生学硕士）
 collaboration: Work Buddy和灵台AI一起构建
-license: MIT
+license: LicenseRef-MITNC-1.0
 tags:
   - nutrition
   - childhood-obesity

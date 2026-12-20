@@ -7,7 +7,7 @@ description: |
   当用户提到儿童肥胖、减肥、小胖墩、孩子体重、儿童饮食控制、肥胖预防、BMI超标、 
   中医证型（胃热/痰湿/气郁/脾虚/脾肾阳虚）、儿童运动、屏幕时间、校餐等话题时触发。
 author: 王润圆（中国注册营养师，昆明医科大学营养与食品卫生学硕士）
-license: MIT
+license: LicenseRef-MITNC-1.0
 labels: [nutrition, childhood-obesity, pediatric-nutrition, weight-management, nutrition-guide]
 ---
 
